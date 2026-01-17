@@ -1,0 +1,24 @@
+# --- Python 通用忽略 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- Mac 系统垃圾文件 ---
+.DS_Store
+
+# --- 项目特定忽略 ---
+# 1. 数据集：千万不要上传原始医学图像数据！
+/data/
+/ROCO_dataset/
+*.jpg
+*.png
+# 但是要保留我们生成的示例图或架构图（如果有专门的文件夹存放）
+!assets/
+!images/
+
+# 2. 临时文件或日志
+*.log
+tmp/
